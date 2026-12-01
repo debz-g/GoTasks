@@ -1,6 +1,6 @@
 package com.debzg.gotasks.presentation.signin
 
-import android.app.Activity
+import androidx.activity.compose.LocalActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.contract.ActivityResultContracts
@@ -38,7 +38,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -50,7 +49,7 @@ import org.koin.androidx.compose.koinViewModel
 @Composable
 fun SignInScreen(modifier: Modifier = Modifier, viewModel: SignInViewModel = koinViewModel()) {
   val state by viewModel.state.collectAsState()
-  val activity = LocalContext.current as Activity
+  val activity = requireNotNull(LocalActivity.current) { "SignInScreen must be hosted in an Activity" }
 
   val authorizationLauncher =
     rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) { result ->

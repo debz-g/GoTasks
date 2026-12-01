@@ -1,5 +1,10 @@
 # GoTasks
 
+[![CI](https://github.com/debz-g/GoTasks/actions/workflows/ci.yml/badge.svg)](https://github.com/debz-g/GoTasks/actions/workflows/ci.yml)
+![Android](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A custom Android client for **Google Tasks** — built because the stock Google Tasks app and widget
 are hard to love, and most third-party alternatives paywall their themes and widgets.
 
