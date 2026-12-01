@@ -5,6 +5,13 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
+> [!IMPORTANT]
+> **This project is discontinued.** The Google Tasks API can't store a time on a task: `due` is
+> date-only, and the API can neither read nor write the time a task is due. A task app where
+> "call the bank at 5pm" syncs as just "today" wasn't worth finishing, so GoTasks stopped here. The
+> code still builds and its tests pass, but it won't get new features. See
+> [Google Tasks API limits](#google-tasks-api-limits-worth-knowing).
+
 A custom Android client for **Google Tasks** — built because the stock Google Tasks app and widget
 are hard to love, and most third-party alternatives paywall their themes and widgets.
 
@@ -136,6 +143,9 @@ It's injected into `BuildConfig` at build time, so no credentials live in source
 Or just hit Run in Android Studio.
 
 ## Roadmap
+
+Discontinued (see the note at the top): the Google Tasks API has no due *time*, so the unchecked
+items below won't be built.
 
 - [x] Project scaffold, theme, Poppins typography
 - [x] Google sign-in + Tasks-scope authorization
